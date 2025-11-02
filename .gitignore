@@ -1,0 +1,30 @@
+# бинарные файлы Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Папки
+/bin
+/build
+/dist
+
+# Временные файлы редактора
+.vscode/
+.idea/
+.DS_Store
+
+# Сборки Docker
+*.tar
+*.log
+
+# Конфиги и окружения
+.env
+*.env
+
+# База данных и volume
+pg_data/
+postgres_data/
